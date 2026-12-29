@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background-color: #334316;
+  color: #fff;
+  font-family: "oswald", open sans, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+h1,
+h2 {
+  font-family: "Oswald", open sans, sans-serif;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 40px;
+  margin-bottom: 24px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 32px;
+  padding: 16px 8%;
+  background-color:#1a322c;
+}
+
+.h1 {
+  color: #fff;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 8px 0;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #ffd166;
+}
+
+section {
+  padding: 96px 8%;
+}
+
+#about,
+#projects {
+  background-color: #f1effc;
+  color: #282063;
+}
+
+#home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  text-align: center;
+}
+
+#home img {
+  width: 220px;
+  height: 220px;
+  margin-bottom: 32px;
+  object-fit: cover;
+  border: 6px solid #ffd166;
+  border-radius: 50%;
+}
+
+#home h2 {
+  font-size: 64px;
+  margin-bottom: 8px;
+}
+
+#home p {
+  font-size: 20px;
+}
+
+#about p {
+  max-width: 700px;
+}
+
+#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+}
+
+#skills li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 32px;
+  background-color: #ffffff;
+  color: #282063;
+  font-weight: 700;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.skill-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+#projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+#projects h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+#projects img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: inset 0 100px 20px rgba(0, 0, 0, 0.5);
+}
+
+#projects a {
+  color: #362c81;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#projects a:hover {
+  text-decoration: underline;
+}
+
+#contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 0 32px;
+}
+
+#contact > h2 {
+  align-self: baseline;
+}
+
+.contact-list {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+  margin-bottom: 32px;
+}
+
+.contact-list a {
+  color: #ffd166;
+  text-decoration: none;
+  margin-left: 8px;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 450px;
+  grid-area: 1 / 2 / span 2;
+  align-self: baseline;
+  justify-self: end;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form h2 {
+  font-size: 40px;
+  margin-bottom: 0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f1effc;
+  color: #282063;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+}
+
+.btn-submit {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffd166;
+  color: #282063;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #fff;
+}
+
+footer {
+  padding: 24px 8%;
+  background-color: #353343;
+  font-size: 16px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 110px;
+  }
+
+  header {
+    flex-direction: column;
+    padding: 12px 16px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    font-size: 16px;
+  }
+
+  section {
+    padding: 64px 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  #home h2 {
+    font-size: 44px;
+  }
+
+  #projects,
+  #contact {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    grid-area: auto;
+    justify-self: start;
+  }
+
+  .contact-form h2 {
+    font-size: 32px;
+  }
+}
