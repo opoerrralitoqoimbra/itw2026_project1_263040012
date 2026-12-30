@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portofoliocss.css">
+</head>
+
+<body>
+    <!--header-->
+    <header>
+        <h1>Alportofolio</h1>
+        
+        <nav>
+            <ul class="nav-links" id="navedit">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <!--hero-->
+        <section id="home">
+            <img src="../image/me.jpg.jpeg" alt="Photo of Alito Qoimbra">
+            <h2>Welcome to My Portfolio</h2>
+            <p>This is a showcase of my work and skills as a student in the Informatics Engineering program at Pasundan University.</p>
+        </section>
+        
+        <!--tentang-->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello, my name is Alito Qoimbra. I am a student in the Informatics Engineering program at Pasundan University. I am an active person with an abstract way of thinking, I love exploring the ideas that constantly swirl around in my mind. I have a keen interest in the world of the Internet of Things (IoT), and I am also deeply passionate about the arts, with theater being one example.
+            </p>
+        </section>
+        
+        <!--skills-->
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>    
+                    <img src="../image/html.jpg" alt="HTML" width="50" height="50">
+                    <span>HTML</span>
+                </li>
+                <li>
+                    <img src="../image/canva.png" alt="Canva" width="50" height="50">
+                    <span>Canva</span>
+                </li>
+                <li>
+                    <img src="../image/css.png" alt="CSS" width="50" height="50">
+                    <span>CSS</span>
+                </li>
+            </ul>
+        </section>
+        
+        <!--projects-->
+        
+        <section id="projects">
+            <h2>Projects</h2>
+            <ul>
+                <li>
+                    <h3>Project 1: band profile</h3>
+                    <img src="../image/projecthtml.png" alt="Project 1" width="320" height="200">
+                    <p>The project I made was actually a daily assignment given by my lecturer</p>
+                </li>
+            </ul>
+        </section>
+
+        <!--CONTACT-->
+        <section id="contact">
+            <h2>contact me</h2>
+            <ul>
+                <li>Email: <a href="mailto:alitoqoimbra@gmail.com">alitoqoimbra@gmail.com</a></li>
+            </ul>
+            <ul>
+                <li>instagram: <a href="https://www.instagram.com/alqoims">alqoims</a></li>
+            </ul>
+            <ul>
+                <li>github: <a href="https://github.com/opoerrralitoqoimbra">opoerrralitoqoimbra</a></li>
+            </ul>
+            <!-- Form Contact Me -->
+            <form class="contact-form" action="#" method="POST">
+                <h2 class="h2-contact">Interested? Get in touch using the form.</h2>
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your Name"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your Email"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>Copyright 2026 ALITO QOIMBRA</p>
+    </footer>
+</body>
+
+    </html>
